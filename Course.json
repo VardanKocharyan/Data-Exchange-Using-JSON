@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Algorithms",
+        "credits": 6,
+        "mandatory": true
+    },
+    {
+        "title": "Databases",
+        "credits": 5,
+        "mandatory": false
+    },
+    {
+        "title": "Operating Systems",
+        "credits": 6,
+        "mandatory": true
+    }
+]

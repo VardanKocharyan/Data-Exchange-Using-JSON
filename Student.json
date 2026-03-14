@@ -1,0 +1,22 @@
+[
+	{
+		"name": "Armen",
+		"age": 17,
+		"gpa": 21.300000
+	},
+	{
+		"name": "Artashes",
+		"age": 19,
+		"gpa": 28.300000
+	},
+	{
+		"name": "Vzgo",
+		"age": 26,
+		"gpa": 21.800000
+	},
+	{
+		"name": "Hexnar",
+		"age": 4,
+		"gpa": 87.000000
+	}
+]
